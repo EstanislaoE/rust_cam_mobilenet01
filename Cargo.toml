@@ -1,0 +1,15 @@
+[package]
+name = "mlengine001"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+linux-embedded-hal = "0.4"
+ssd1306 = "0.9"
+bh1750-embedded = "0.1"
+embedded-graphics = "0.8"
+embedded-hal-bus = "0.2"
+
+tract-onnx = "0.23"
+v4l = "0.14"
+image = "0.25"
